@@ -3,7 +3,7 @@
 
 class employee:
     start_time = "10am"
-    end_time = "6pm"
+    end_time = "6pm"  
 
 class teacher(employee):
     def __init__(self, subject):
