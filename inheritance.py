@@ -13,3 +13,5 @@ t1 = teacher("math")
 
 
 print(t1.subject, t1.start_time, t1.end_time)
+
+class student:
